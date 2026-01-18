@@ -1,0 +1,105 @@
+.hx-guides-page {
+  padding: 28px 18px 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.hx-guides-title {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  margin: 10px 0 22px;
+  color: #0b2f57;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.hx-guides-empty {
+  text-align: left;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Tarjeta blanca */
+.hx-guides-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+  padding: 22px;
+  overflow-x: auto; /* por si en pantallas chicas no cabe */
+}
+
+/* Tabla */
+.hx-guides-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  min-width: 980px; /* para conservar el look de “tabla grande” */
+}
+
+.hx-guides-table th,
+.hx-guides-table td {
+  border: 1px solid #d7dbe0;
+  padding: 18px 16px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+}
+
+.hx-guides-table thead th {
+  background: linear-gradient(180deg, #0b3b73 0%, #0a2f5e 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.hx-guides-table tbody td {
+  background: #ffffff;
+  color: #0b2f57;
+  font-weight: 600;
+}
+
+/* Acciones (botones alineados como en la imagen) */
+.hx-guides-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hx-guides-actions button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  color: #fff;
+  min-width: 190px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.16);
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.hx-guides-actions button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+.hx-guides-actions button:active {
+  transform: translateY(0px);
+  filter: brightness(0.98);
+}
+
+/* Colores de botones como tu referencia */
+.btn-update {
+  background: #f5a400; /* naranja */
+}
+
+.btn-history {
+  background: #22a845; /* verde */
+}
+
+.btn-delete {
+  background: #0b86ff; /* azul */
+}

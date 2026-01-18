@@ -1,0 +1,38 @@
+.header {
+    padding: 22px 28px;
+    text-align: center; /* ✅ centra todo el texto */
+  }
+  
+  .header__title {
+    margin: 0;
+    font-size: 54px;
+    font-weight: 900;
+    color: white;
+  }
+  
+  .header__subtitle {
+    margin-top: 6px;
+    margin-bottom: 18px;
+    opacity: 0.9;
+    color: white;
+  }
+  
+  .header__buttons {
+    display: flex;
+    justify-content: center; /* ✅ centra los botones */
+    gap: 14px;
+  }
+  
+  .header__btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-weight: 700;
+  }
+  
+  .header__btn.active {
+    border: 3px solid #2a66ff;
+  }
+  

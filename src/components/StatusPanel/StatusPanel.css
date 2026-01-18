@@ -1,0 +1,52 @@
+/* SOLO afecta Estado general */
+
+.hx-status-page{
+    width: min(1100px, 92vw);
+    margin: 22px auto 48px;
+  }
+  
+  .hx-status-title{
+    margin: 10px 0 18px;
+    font-size: 44px;
+    font-weight: 900;
+    color: #fff;
+    text-align: center;
+    letter-spacing: .2px;
+    text-shadow: 0 8px 22px rgba(0,0,0,.25);
+  }
+  
+  .hx-status-card{
+    width: min(720px, 92vw);
+    margin: 0 auto;
+    background: #fff;
+    color: #071f3a;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.18);
+    padding: 34px 26px;
+    text-align: center;
+  }
+  
+  .hx-status-block{
+    padding: 18px 8px;
+  }
+  
+  .hx-status-label{
+    font-size: 44px;
+    font-weight: 900;
+    color: #0a2e57;
+    margin-bottom: 18px;
+  }
+  
+  .hx-status-value{
+    font-size: 56px;
+    font-weight: 900;
+    color: #071f3a;
+  }
+  
+  @media (max-width: 520px){
+    .hx-status-title{ font-size: 34px; }
+    .hx-status-label{ font-size: 32px; }
+    .hx-status-value{ font-size: 44px; }
+  }
+
+  
